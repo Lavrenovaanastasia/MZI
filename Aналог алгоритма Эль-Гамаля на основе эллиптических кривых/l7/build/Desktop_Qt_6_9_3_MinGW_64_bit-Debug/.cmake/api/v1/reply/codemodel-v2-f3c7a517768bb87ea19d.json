@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-679f3bd3074b08608daf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "l7",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "l7::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-l7-Debug-00152f72ecec12d4f898.json",
+					"name" : "l7",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "l7_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-l7_autogen-Debug-e3d6cab27977922fb063.json",
+					"name" : "l7_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "l7_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-l7_autogen_timestamp_deps-Debug-0123eb6b821a232c0258.json",
+					"name" : "l7_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/BGYIR/4kyrs/7sem/MZI/l7/l7/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug",
+		"source" : "D:/BGYIR/4kyrs/7sem/MZI/l7/l7"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

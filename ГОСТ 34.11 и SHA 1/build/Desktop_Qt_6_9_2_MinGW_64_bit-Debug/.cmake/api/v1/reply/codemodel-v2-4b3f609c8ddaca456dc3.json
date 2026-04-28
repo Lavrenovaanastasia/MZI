@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-4bc8ee56572c31e775b9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "l5",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "l5::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-l5-Debug-01be596c30ff0954fef2.json",
+					"name" : "l5",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "l5_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-l5_autogen-Debug-e1a4febc561def9121e8.json",
+					"name" : "l5_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "l5_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-l5_autogen_timestamp_deps-Debug-e0ea34b3b0543970c44b.json",
+					"name" : "l5_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/BGYIR/4kyrs/7sem/MZI/l5/l5/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug",
+		"source" : "D:/BGYIR/4kyrs/7sem/MZI/l5/l5"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

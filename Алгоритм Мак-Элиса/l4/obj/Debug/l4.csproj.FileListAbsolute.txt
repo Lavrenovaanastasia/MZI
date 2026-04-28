@@ -1,0 +1,10 @@
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\bin\Debug\l4.exe.config
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\bin\Debug\l4.exe
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\bin\Debug\l4.pdb
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\obj\Debug\l4.csproj.AssemblyReference.cache
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\obj\Debug\l4.Properties.Resources.resources
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\obj\Debug\l4.csproj.GenerateResource.cache
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\obj\Debug\l4.csproj.CoreCompileInputs.cache
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\obj\Debug\l4.exe
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\obj\Debug\l4.pdb
+D:\BGYIR\4kyrs\7sem\MZI\l4\l4\l4\obj\Debug\l4.exe.config

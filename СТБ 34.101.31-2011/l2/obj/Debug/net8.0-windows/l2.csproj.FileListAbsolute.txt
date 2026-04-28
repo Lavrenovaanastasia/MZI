@@ -1,0 +1,16 @@
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\bin\Debug\net8.0-windows\l2.exe
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\bin\Debug\net8.0-windows\l2.deps.json
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\bin\Debug\net8.0-windows\l2.runtimeconfig.json
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\bin\Debug\net8.0-windows\l2.dll
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\bin\Debug\net8.0-windows\l2.pdb
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.Form1.resources
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.csproj.GenerateResource.cache
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.GeneratedMSBuildEditorConfig.editorconfig
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.AssemblyInfoInputs.cache
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.AssemblyInfo.cs
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.csproj.CoreCompileInputs.cache
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.dll
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\refint\l2.dll
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.pdb
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\l2.genruntimeconfig.cache
+D:\BGYIR\4kyrs\7sem\MZI\l2\l2\l2\obj\Debug\net8.0-windows\ref\l2.dll
